@@ -1,214 +1,32 @@
 # Icy Clear Research
 
-Icy Clear Research is an independent cognitive systems laboratory focused on designing executable personal operating systems for awareness, energy regulation, behavior, and adaptive decision-making.
+**Chad Hamilton · Independent researcher and creative technologist**
 
-The project combines:
+[Open the research journal](https://icy-clear-research.vercel.app/) · [About me](https://icy-clear-research.vercel.app/#about) · [GitHub profile](https://github.com/icyNatural)
 
-- cognitive modeling
-- physiological telemetry
-- language systems
-- behavioral feedback loops
-- software tooling
-- applied philosophy
+I build software to investigate questions I can hear, see or test. This repository holds the public journal and its interactive instruments.
 
-into unified, real-world systems.
+## Try the first study
 
-Rather than treating thought as abstract theory, Icy Clear Research approaches cognition as an interactive architecture that can be observed, modeled, measured, and iterated.
+Open [What does a curve sound like?](https://icy-clear-research.vercel.app/#instrument), press **Listen**, and switch between **3:2** and **5:4**. The low tone stays at 220 Hz. The other tone changes from 330 Hz to 275 Hz. The curve closes after two cycles of the low tone in the first case and four in the second.
 
----
+## Journal
 
-# Research Domains
+| Entry | Question | Type |
+| --- | --- | --- |
+| 001 | [What does a curve sound like?](https://icy-clear-research.vercel.app/#curve) | Interactive study |
+| 002 | [How long does a ping stay a ping?](https://icy-clear-research.vercel.app/#ping) | Proposed listening test |
+| 003 | [Where does recall turn into invention?](https://icy-clear-research.vercel.app/#recall) | Local AI prototype |
+| 004 | [What changes when a tool comes within reach?](https://icy-clear-research.vercel.app/#possibility) | Interactive exhibition |
+| 005 | [When is a sentence clear enough to act on?](https://icy-clear-research.vercel.app/#language) | Field note |
+| 006 | [What gets lost in a single readiness score?](https://icy-clear-research.vercel.app/#energy) | Interface study |
 
-## Cognitive Systems
+## Run locally
 
-Modeling how perception, interpretation, attention, and internal states shape behavior over time.
+Run `python -m http.server 8000 --directory site --bind 127.0.0.1` from the repository root and open [localhost](http://127.0.0.1:8000/). The site uses the browser’s Canvas and Web Audio APIs. It has no package dependencies.
 
-### Focus Areas
+## Add a study
 
-- state detection
-- behavioral trajectories
-- cognitive modes
-- pattern recognition
-- decision architecture
-- symbolic compression
+Append an entry to the `entries` array in [site/journal.js](site/journal.js). Use a unique, stable ID so readers can return to a specific note. Describe the question, what you changed, what you observed and what remains uncertain. Label proposed tests explicitly. Link public evidence when available.
 
----
-
-## Language Architecture
-
-Exploring language as an executable control layer rather than passive description.
-
-### Research Includes
-
-- linguistic precision systems
-- semantic framing
-- symbolic cognition
-- perception-shaping language
-- instruction → behavior pathways
-- meaning compression and expansion
-
----
-
-## Identity & Behavioral Systems
-
-Studying how repeated actions, environmental reinforcement, and internal narratives evolve into identity-level structures.
-
-### Areas Include
-
-- habit recursion
-- feedback loops
-- motivational systems
-- identity stabilization
-- behavioral momentum
-- reinforcement environments
-
----
-
-## Energy & State Modeling
-
-Building systems that interpret physiological and behavioral signals into usable readiness and recovery metrics.
-
-### Signals Include
-
-- HRV
-- sleep
-- recovery patterns
-- activity load
-- behavioral consistency
-- cognitive fatigue
-
-The objective is to convert raw telemetry into adaptive behavioral guidance.
-
----
-
-# Active Systems
-
-## Energy Engine
-
-A real-time readiness and recovery system that transforms physiological and behavioral inputs into dynamic state modeling.
-
-### Core Pipeline
-
-```text
-State → Processing → Interpretation → Adaptive Output
-```
-
----
-
-## Icy Natural OS
-
-A browser-based cognitive navigation system for exploring:
-
-```text
-State → Meaning → Questions → Patterns → Action
-```
-
-Functions as a personal operating environment for reflection, analysis, and behavioral awareness.
-
----
-
-## Cognitive Mode Engine
-
-A structured cognition framework that enables dynamic shifts between thinking styles and interpretive modes.
-
-### Examples
-
-- Socratic analysis
-- systems thinking
-- compression vs resolution modes
-- adversarial reasoning
-- symbolic interpretation
-
----
-
-## Phase Systems
-
-Temporal state architectures aligned with:
-
-- circadian flow
-- energy fluctuations
-- cognitive readiness
-- behavioral rhythm
-
-Designed to improve timing, recovery, and workload alignment.
-
----
-
-# Methodology
-
-The laboratory operates through iterative implementation rather than static theorizing.
-
-## Core Principles
-
-- models must survive real usage
-- systems evolve through feedback
-- language affects behavior
-- awareness requires instrumentation
-- cognition can be operationalized
-- implementation reveals truth faster than abstraction
-
----
-
-# Repository Structure
-
-```text
-/apps
-    Working software systems and interfaces
-
-/systems
-    Architectures, engines, and operational models
-
-/essays
-    Conceptual frameworks and theoretical exploration
-
-/experiments
-    Prototype systems and active research directions
-
-/data
-    Telemetry, logs, behavioral inputs, and processing pipelines
-```
-
----
-
-# Long-Term Objective
-
-To develop a cohesive personal intelligence infrastructure capable of:
-
-- detecting internal state accurately
-- adapting behavior dynamically
-- learning from repeated patterns
-- improving decision quality over time
-- integrating cognition, physiology, and environment
-- evolving identity through structured feedback systems
-
----
-
-# Philosophy
-
-Icy Clear Research treats cognition as infrastructure.
-
-The objective is not productivity optimization alone, but the construction of systems that increase clarity, adaptability, self-awareness, and behavioral coherence over time.
-
-This repository is a living laboratory:
-
-- theory
-- implementation
-- experimentation
-- failure
-- refinement
-- iteration
-
-all occur in public.
-
----
-
-# Author
-
-## Chad Hamilton
-
-- Cognitive Systems
-- Language Architecture
-- Behavioral Modeling
-- Personal Operating Systems
-- Applied Philosophy
-- Human-System Design
+[Original research statement](original-research-statement.md)
