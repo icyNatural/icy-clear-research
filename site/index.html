@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090f15">
+<title>Icy Clear Research — Chad Hamilton</title>
+<meta name="description" content="Chad Hamilton’s independent research journal. Play two tones, draw their relationship and explore working notes on sound, perception, language and local AI.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="journal.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="./"><img width="40" height="40" alt="" src="mark.svg">Icy Clear Research</a>
+<nav aria-label="Main"><a href="#journal">Journal</a><a href="#about">About</a><a class="github" href="https://github.com/icyNatural">GitHub <span>↗</span></a></nav>
+</div></header>
+<main>
+<section class="stage" id="instrument" aria-labelledby="title">
+<div class="wrap hero">
+<div class="intro">
+<div class="mono label"><i></i> Interactive study &nbsp; / &nbsp; 001</div>
+<h1 id="title">What does a<br>curve <em>sound</em> like?</h1>
+<p>Two tones draw this curve. Change their frequency ratio and listen to the shape shift.</p>
+<div class="actions">
+<button id="hear" aria-pressed="false"><svg width="19" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 8v4m4-8v12m4-15v18m4-14v10m4-7v4"/></svg><span>Listen</span></button>
+<a href="#curve">Read the study <span>↗</span></a>
+</div>
+<small id="msg" role="status"></small>
+</div>
+<div class="figure">
+<div class="plot">
+<canvas id="wave" role="img" aria-label="Lissajous curve for a three to two frequency ratio"></canvas>
+<b class="tl">+</b><b class="tr">+</b><b class="bl">+</b><b class="br">+</b>
+</div>
+<div class="controls"><div role="group" aria-label="Frequency ratio" id="ratios">
+<button aria-pressed="false">1:1</button><button aria-pressed="true">3:2</button><button aria-pressed="false">4:3</button><button aria-pressed="false">5:4</button>
+</div><output id="freq" aria-live="polite">220 + 330 Hz</output></div>
+</div>
+</div></section>
+<section id="journal" class="wrap">
+<div class="sub"><div><div class="mono">Chad Hamilton &nbsp; / &nbsp; Independent researcher</div>
+<h2>Research journal</h2></div>
+<label class="select"><select aria-label="Filter journal by topic" id="filter"><option value="">All topics</option></select></label></div>
+<div id="list"></div>
+<noscript>This instrument and journal require JavaScript. <a href="https://github.com/icyNatural/icy-clear-research">Read the repository on GitHub.</a></noscript>
+</section>
+<section class="wrap about" id="about">
+<div><div class="mono">About the author</div><h2>Chad Hamilton</h2><p>Independent researcher<br> &amp; creative technologist</p></div>
+<div><p>I catch myself wondering how much of a sound I can change before I stop hearing the thing that made it. A metal ping becomes a kick drum. A loop becomes a place.</p>
+<p>I build software to follow questions like that. Sometimes the instrument is a synthesizer. Sometimes it’s a search engine that lets me look back at what I actually wrote before an AI tries to make sense of it.</p>
+<p>This is my public notebook. Each entry tells you what you can try, what the work shows so far, and what I still want to find out.</p>
+<a href="https://github.com/icyNatural">GitHub ↗</a> &nbsp; &nbsp; <a href="https://consilience-generative-mathematics.vercel.app/">CONSILIENCE ↗</a></div>
+</section>
+</main>
+<footer class="wrap bar"><a class="brand" href="./"><img width="30" height="30" alt="" src="mark.svg">Icy Clear Research</a><a href="#instrument">Back to top ↑</a></footer>
+<dialog id="entry" aria-labelledby="entrytitle"><div class="tools"><button id="copy">Copy link</button><button id="close" autofocus>Close &nbsp; ×</button></div><article></article></dialog>
+</body></html>
