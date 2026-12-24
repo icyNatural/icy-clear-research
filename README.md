@@ -30,3 +30,9 @@ Run `python -m http.server 8000 --directory site --bind 127.0.0.1` from the repo
 Append an entry to the `entries` array in [site/journal.js](site/journal.js). Use a unique, stable ID so readers can return to a specific note. Describe the question, what you changed, what you observed and what remains uncertain. Label proposed tests explicitly. Link public evidence when available.
 
 [Original research statement](original-research-statement.md)
+
+## Research typography
+
+The visual system separates variable Saira (research questions, navigation and tabular instrument measurements), Atkinson Hyperlegible Next (body and journal metadata), and Noto Sans Math (missing scientific symbols). All font assets are self-hosted without third-party font requests; see [font licenses](site/fonts/).
+
+Headings use adjustable width and weight instead of ornamental serif/italic accents. Reading text remains sentence case, with responsive wrapping on narrow screens. Canvas, audio, journal entries and routing remain unchanged.
